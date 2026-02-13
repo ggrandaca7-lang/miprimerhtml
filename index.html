@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Tarjeta de Sorpresa</title>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<main class="card">
+		<h1>PARA MI MEJOR AMIGA DE LA VIDA TERESITA</h1>
+		<p class="intro">Feliz San Valentín, mi mejor amiga 💖 Gracias por ser mi soporte emocional, mi cómplice oficial y la única que me entiende con solo una mirada 👀❤️</p>
+		<div class="controls">
+			<button id="sorpresa">Mostrar sorpresa</button>
+			<button id="recordBtn">Grabar sorpresa (5s)</button>
+		</div>
+		<div id="message" class="hidden">
+			<img id="photo" src="images/mary.jpg.jpeg" alt="Tu foto" class="photo hidden" style="display:none">
+			<h2>TERESITA</h2>
+			<p>Gracias por ser mi persona favorita. Esta es una sorpresa solo para ti 💖</p>
+		</div>
+		<div id="hearts" aria-hidden="true"></div>
+		<div id="confetti" aria-hidden="true"></div>
+		<!-- Reproductor YouTube (se carga solo al mostrar la sorpresa) -->
+		<iframe id="ytplayer" style="display:none;width:0;height:0;border:0" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+	</main>
+	<script src="script.js"></script>
+</body>
+</html>
+
